@@ -46,25 +46,16 @@ Contributions:
 
 
 
-\## Yefanov Ilya
+## Yefanov Ilya
+Contributions:
 
+- Review of Queue, Worker and lease logic.
+- Implementation of duplicate ACK protection test.
+- Implementation of expired lease and stale ACK test.
+- Independent testing of the distributed system.
+- Documentation of additional experiments.
 
-
-Planned responsibilities:
-
-
-
-\- Queue and Worker implementation review.
-
-\- Lease and ACK mechanism testing and improvement.
-
-\- Worker failure and recovery testing.
-
-\- Additional error handling and documentation.
-
-
-
-The actual contributions will be recorded after implementation.
+All additional tests passed successfully.
 
 
 

@@ -70,3 +70,28 @@ Raw evidence: logs/combined.log
 The experiments demonstrate that idempotency prevents duplicate ticket creation and lease-based failover allows another worker to process an unfinished request.
 
 The main limitation is that ticket data is stored in memory. If the Queue service stops, its data is lost.
+
+## Additional ACK and Lease Protection Tests
+These tests were executed by Ilya Yefanov using
+Python unittest and the Flask test client.
+
+Run commands:
+
+```bash
+python test_ack.py
+python test_expired_lease.py
+python -m unittest test_ack test_expired_lease -v
+```
+
+| Test | Expected result | Actual result | Status |
+|---|---|---|---|
+| Duplicate ACK | Ticket completed only once | HTTP 200, duplicate_ack=true, completion_count=1 | PASS |
+| Expired lease | Old ACK rejected and new worker completes ticket | Worker A HTTP 409, Worker B HTTP 200, attempts=2, completion_count=1 | PASS |
+
+### Conclusion
+Repeated acknowledgements do not create additional
+recorded completions. An expired lease token cannot
+be used to complete a ticket assigned to another worker.
+
+All eight integration tests and both additional Queue
+tests passed successfully.
