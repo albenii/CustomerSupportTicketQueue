@@ -1,0 +1,134 @@
+ * Serving Flask app 'gateway'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5001
+Press CTRL+C to quit
+127.0.0.1 - - [20/Dec/2026 15:32:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:57] "GET /health HTTP/1.1" 200 -
+[SUBMIT] request_id=REQ-001 status=201
+127.0.0.1 - - [20/Dec/2026 15:32:57] "POST /tickets HTTP/1.1" 201 -
+127.0.0.1 - - [20/Dec/2026 15:32:57] "GET /tickets/T-001 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:57] "GET /tickets/T-001 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:57] "GET /tickets/T-001 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:57] "GET /tickets/T-001 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:58] "GET /tickets/T-001 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:58] "GET /tickets/T-001 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:58] "GET /tickets/T-001 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:58] "GET /tickets/T-001 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:58] "GET /tickets/T-001 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:58] "GET /tickets/T-001 HTTP/1.1" 200 -
+[SUBMIT] request_id=REQ-002 status=201
+127.0.0.1 - - [20/Dec/2026 15:32:58] "POST /tickets HTTP/1.1" 201 -
+127.0.0.1 - - [20/Dec/2026 15:32:58] "GET /tickets/T-002 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:59] "GET /tickets/T-002 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:59] "GET /tickets/T-002 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:59] "GET /tickets/T-002 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:59] "GET /tickets/T-002 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:59] "GET /tickets/T-002 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:32:59] "GET /tickets/T-002 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:00] "GET /tickets/T-002 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:00] "GET /tickets/T-002 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:00] "GET /tickets/T-002 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:00] "GET /stats HTTP/1.1" 200 -
+[SUBMIT] request_id=REQ-003 status=201
+[DEMO] Ticket saved; delaying HTTP response for 3 seconds
+[SUBMIT] request_id=REQ-003 status=200
+127.0.0.1 - - [20/Dec/2026 15:33:01] "POST /tickets HTTP/1.1" 200 -
+[SUBMIT] request_id=REQ-003 status=200
+127.0.0.1 - - [20/Dec/2026 15:33:01] "POST /tickets HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:01] "GET /stats HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:01] "GET /tickets/T-003 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:01] "GET /tickets/T-003 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:01] "GET /tickets/T-003 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:01] "GET /tickets/T-003 HTTP/1.1" 200 -
+[SUBMIT] request_id=REQ-004 status=201
+127.0.0.1 - - [20/Dec/2026 15:33:01] "POST /tickets HTTP/1.1" 201 -
+127.0.0.1 - - [20/Dec/2026 15:33:01] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:01] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:02] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:02] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:02] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:02] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:02] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:02] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:02] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:03] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:03] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:03] "POST /tickets HTTP/1.1" 201 -
+127.0.0.1 - - [20/Dec/2026 15:33:03] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:03] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:03] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:03] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:04] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:04] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:04] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:04] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:04] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:05] "GET /tickets/T-004 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:05] "GET /tickets/T-004 HTTP/1.1" 200 -
+[SUBMIT] request_id=REQ-005 status=201
+127.0.0.1 - - [20/Dec/2026 15:33:05] "POST /tickets HTTP/1.1" 201 -
+127.0.0.1 - - [20/Dec/2026 15:33:05] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:05] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:05] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:05] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:06] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:07] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:07] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:07] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:07] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:08] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:08] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:08] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:08] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:08] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:08] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:09] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:09] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:09] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:09] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:09] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:10] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:10] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:10] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:10] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:10] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:10] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:11] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:11] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:11] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:11] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:11] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:12] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:12] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:12] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:12] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:12] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:12] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:13] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:13] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:13] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:13] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:13] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:14] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:14] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:14] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:14] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:14] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:14] "GET /tickets/T-005 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:14] "GET /stats HTTP/1.1" 200 -
+[SUBMIT] request_id=REQ-006 status=201
+127.0.0.1 - - [20/Dec/2026 15:33:14] "POST /tickets HTTP/1.1" 201 -
+127.0.0.1 - - [20/Dec/2026 15:33:14] "GET /tickets/T-006 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:15] "GET /tickets/T-006 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:15] "GET /tickets/T-006 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:15] "GET /tickets/T-006 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:15] "GET /tickets/T-006 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:15] "GET /tickets/T-006 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:16] "GET /tickets/T-006 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:16] "GET /tickets/T-006 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:16] "GET /tickets/T-006 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 15:33:16] "GET /stats HTTP/1.1" 200 -
+[SUBMIT] request_id=REQ-001 status=409
+127.0.0.1 - - [20/Dec/2026 15:33:16] "POST /tickets HTTP/1.1" 409 -
+127.0.0.1 - - [20/Dec/2026 15:33:16] "GET /stats HTTP/1.1" 200 -

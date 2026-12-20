@@ -1,0 +1,10 @@
+ * Serving Flask app 'worker'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5004
+Press CTRL+C to quit
+127.0.0.1 - - [20/Dec/2026 15:33:07] "GET /health HTTP/1.1" 200 -
+[worker-B] PROCESSING T-005, attempt=2, delay=1s
+[worker-B] ACK accepted: T-005
+[worker-B] PROCESSING T-006, attempt=1, delay=1s
+[worker-B] ACK accepted: T-006
